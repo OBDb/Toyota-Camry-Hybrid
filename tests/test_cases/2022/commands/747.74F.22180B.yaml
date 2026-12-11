@@ -1,0 +1,14 @@
+command_id: 747.74F.22180B
+test_cases:
+- expected_values:
+    CAMRYH_HYBRID_BAT_IAT_1: 64.79725
+  response: 74F0562180B44A3
+- expected_values:
+    CAMRYH_HYBRID_BAT_IAT_1: 64.97896
+  response: 74F0562180B44BD
+- expected_values:
+    CAMRYH_HYBRID_BAT_IAT_1: 65.06981
+  response: 74F0562180B44CA
+- expected_values:
+    CAMRYH_HYBRID_BAT_IAT_1: 65.11873
+  response: 74F0562180B44D1
