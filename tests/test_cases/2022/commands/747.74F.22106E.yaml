@@ -1,0 +1,8 @@
+command_id: 747.74F.22106E
+test_cases:
+- expected_values:
+    CAMRYH_AC_POWER_CONS_747: -12500
+  response: 74F0462106E00
+- expected_values:
+    CAMRYH_AC_POWER_CONS_747: -12499.9985
+  response: 74F0462106E03
