@@ -1,0 +1,32 @@
+command_id: 747.74F.221F9A
+test_cases:
+- expected_values:
+    CAMRYH_HYBRID_BAT_CURRENT: 0.8
+  response: |-
+    74F1009621F9A06003F
+    74F21C0000800000000
+- expected_values:
+    CAMRYH_HYBRID_BAT_CURRENT: 3.1
+  response: |-
+    74F1009621F9A06003F
+    74F21C0001F00000000
+- expected_values:
+    CAMRYH_HYBRID_BAT_CURRENT: 0.8
+  response: |-
+    74F1009621F9A060040
+    74F2100000800000000
+- expected_values:
+    CAMRYH_HYBRID_BAT_CURRENT: 3.3
+  response: |-
+    74F1009621F9A060040
+    74F2100002100000000
+- expected_values:
+    CAMRYH_HYBRID_BAT_CURRENT: 0.7
+  response: |-
+    74F1009621F9A060042
+    74F2100000700000000
+- expected_values:
+    CAMRYH_HYBRID_BAT_CURRENT: 6543.8
+  response: |-
+    74F1009621F9A060042
+    74F2180FF9E00000000
