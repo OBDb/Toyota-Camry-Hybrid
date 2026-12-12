@@ -16,6 +16,12 @@ test_cases:
     7582A1007611600393C
     7582A21000000000000
 - expected_values:
+    CAMRYH_TIRE_T_FL: 18
+    CAMRYH_TIRE_T_RL: 16
+  response: |-
+    7582A100761163A0038
+    7582A21000000000000
+- expected_values:
     CAMRYH_TIRE_T_FL: 23
     CAMRYH_TIRE_T_FR: 21
     CAMRYH_TIRE_T_RL: 22
