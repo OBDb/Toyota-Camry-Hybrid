@@ -25,17 +25,17 @@ test_cases:
     7DA1009621F9A0E003E
     7DA21C0FFEA00000000
 - expected_values:
+    CAMRYH_HVBAT_C: 31.9
+    CAMRYH_HVBAT_V: 254
+  response: |-
+    7DA1009621F9A0E003F
+    7DA2180013F00000000
+- expected_values:
     CAMRYH_HVBAT_C: 0.9
     CAMRYH_HVBAT_V: 255
   response: |-
     7DA1009621F9A0E003F
     7DA21C0000900000000
-- expected_values:
-    CAMRYH_HVBAT_C: 3.1
-    CAMRYH_HVBAT_V: 255
-  response: |-
-    7DA1009621F9A0E003F
-    7DA21C0001F00000000
 - expected_values:
     CAMRYH_HVBAT_C: -0.2
     CAMRYH_HVBAT_V: 261
