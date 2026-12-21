@@ -138,6 +138,7 @@ supported_commands_by_ecu:
   - 7DF.0110
   - 7DF.0130
   - 7DF.0131
+  - 7DF.0133
   - 7DF.0134
   - 7DF.0143
   - 7DF.0144
@@ -423,6 +424,7 @@ unsupported_commands_by_ecu:
   - 7E0.0121:MIL_DIST
   - 7E0.0130:WARM_UPS
   - 7E0.0131:CLR_DIST
+  - 7E0.0133:BARO
   - 7E0.0134:LAMBDA11_CURRENT,O2S11_CURRENT
   - 7E0.0143:LOAD_ABS
   - 7E0.0145:TP_R
@@ -495,6 +497,7 @@ unsupported_commands_by_ecu:
   - 7E2.7EA.0121
   - 7E2.7EA.0130
   - 7E2.7EA.0131
+  - 7E2.7EA.0133
   - 7E2.7EA.014D
   - 7E2.7EA.014E
   "7E3":
@@ -505,6 +508,7 @@ unsupported_commands_by_ecu:
   - 7E3.7EB.0121
   - 7E3.7EB.0130
   - 7E3.7EB.0131
+  - 7E3.7EB.0133
   - 7E3.7EB.014D
   - 7E3.7EB.014E
   "7E5":

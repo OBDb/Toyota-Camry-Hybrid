@@ -3,6 +3,14 @@ test_cases:
 - expected_values:
     CAMRYH_LAT_G: 0
     CAMRYH_LNG_G: 0
+    CAMRYH_STEERING_ANGLE: 421.1
+    CAMRYH_YAW: -8
+  response: |-
+    7B81009614700007890
+    7B82173000200000000
+- expected_values:
+    CAMRYH_LAT_G: 0
+    CAMRYH_LNG_G: 0
     CAMRYH_STEERING_ANGLE: -11.3
     CAMRYH_YAW: -1
   response: |-
