@@ -1,0 +1,9 @@
+# Synthetic ISO-TP examples.
+command_id: 7D2.7DA.221093|f=2018-2024
+test_cases:
+- expected_values:
+    CAMRYH_MG2_COOLANT_T_1093: -5
+  response: 7DA0462109323
+- expected_values:
+    CAMRYH_MG2_COOLANT_T_1093: 72
+  response: 7DA0462109370

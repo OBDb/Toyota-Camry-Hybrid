@@ -1,0 +1,11 @@
+# Synthetic ISO-TP examples.
+command_id: 7D2.7DA.2210AB|f=2018-2024
+test_cases:
+- expected_values:
+    CAMRYH_BOOST_UP_T_10AB: -5
+    CAMRYH_BOOST_LOW_T_10AB: -3
+  response: 7DA056210AB2325
+- expected_values:
+    CAMRYH_BOOST_UP_T_10AB: 72
+    CAMRYH_BOOST_LOW_T_10AB: 73
+  response: 7DA056210AB7071

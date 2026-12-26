@@ -1,0 +1,9 @@
+# Synthetic ISO-TP examples.
+command_id: 7D2.7DA.221004|f=2018-2024
+test_cases:
+- expected_values:
+    CAMRYH_TRANSAXLE_T_1004: -1
+  response: 7DA06621004125327
+- expected_values:
+    CAMRYH_TRANSAXLE_T_1004: 74
+  response: 7DA06621004125372

@@ -1,0 +1,17 @@
+# Synthetic ISO-TP examples.
+command_id: 7D2.7DA.225018|fc=1,f=2018-2024
+test_cases:
+- expected_values:
+    CAMRYH_HV_T_1_5018: 20
+    CAMRYH_HV_T_2_5018: 24
+    CAMRYH_HV_T_3_5018: 34
+  response: |-
+    7DA100962501846504A
+    7DA219A546000000000
+- expected_values:
+    CAMRYH_HV_T_1_5018: 27
+    CAMRYH_HV_T_2_5018: 39
+    CAMRYH_HV_T_3_5018: 41
+  response: |-
+    7DA10096250184D5859
+    7DA219A5B6800000000

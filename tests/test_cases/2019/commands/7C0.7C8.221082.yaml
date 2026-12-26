@@ -1,0 +1,9 @@
+# Synthetic ISO-TP examples.
+command_id: 7C0.7C8.221082|f=2018-2024
+test_cases:
+- expected_values:
+    CAMRYH_FUEL_VOL_1082: 3.3
+  response: 7C80562108204E2
+- expected_values:
+    CAMRYH_FUEL_VOL_1082: 9.9
+  response: 7C8056210820EA6
