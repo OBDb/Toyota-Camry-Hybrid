@@ -1,0 +1,9 @@
+# Synthetic ISO-TP examples.
+command_id: 7D2.7DA.227A76|f=2018-2024
+test_cases:
+- expected_values:
+    CAMRYH_HV_SOC_7A76: 0
+  response: 7DA04627A7600
+- expected_values:
+    CAMRYH_HV_SOC_7A76: 50.196078431
+  response: 7DA04627A7680

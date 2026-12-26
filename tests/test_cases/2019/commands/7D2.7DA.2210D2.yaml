@@ -1,0 +1,13 @@
+# Synthetic ISO-TP examples.
+command_id: 7D2.7DA.2210D2|fc=1,f=2018-2024
+test_cases:
+- expected_values:
+    CAMRYH_MG1_T_10D2: -1
+  response: |-
+    7DA10096210D2125327
+    7DA219ABC0100000000
+- expected_values:
+    CAMRYH_MG1_T_10D2: 74
+  response: |-
+    7DA10096210D2125372
+    7DA219ABC0100000000

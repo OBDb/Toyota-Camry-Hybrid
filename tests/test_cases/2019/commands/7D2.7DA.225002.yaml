@@ -1,0 +1,9 @@
+# Synthetic ISO-TP examples.
+command_id: 7D2.7DA.225002|f=2018-2024
+test_cases:
+- expected_values:
+    CAMRYH_HV_FAN_1_5002: 45.5
+  response: 7DA05625002125B
+- expected_values:
+    CAMRYH_HV_FAN_1_5002: null
+  response: 7DA0562500212FF
