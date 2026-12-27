@@ -1801,7 +1801,7 @@
   ]},
 { "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"21": "8A"}, "freq": 1, "filter": { "from": 2012, "to": 2017 },
   "signals": [
-    {"id": "CAMRYH_POWER_RESOURCE_IB", "path": "Engine", "fmt": { "len": 16, "max": 655022, "min": -327, "mul": 10, "add": -327.68, "unit": "milliamps" }, "name": "Power resource IB"}
+    {"id": "CAMRYH_POWER_RESOURCE_IB", "path": "Engine", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "div": 100, "add": -327.68, "unit": "amps" }, "name": "Power resource current", "suggestedMetric": "tractionBatteryCurrent"}
   ]},
 { "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"21": "8E"}, "freq": 1, "filter": { "from": 2012, "to": 2017 },
   "signals": [
