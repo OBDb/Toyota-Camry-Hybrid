@@ -43,6 +43,14 @@ test_cases:
 - expected_values:
     CAMRYH_LAT_G: 0
     CAMRYH_LNG_G: 0
+    CAMRYH_STEERING_ANGLE: 1.6
+    CAMRYH_YAW: 0
+  response: |-
+    7B81009614700008080
+    7B8211000EF00000000
+- expected_values:
+    CAMRYH_LAT_G: 0
+    CAMRYH_LNG_G: 0
     CAMRYH_STEERING_ANGLE: -452.2
     CAMRYH_YAW: 7
   response: |-
@@ -56,14 +64,6 @@ test_cases:
   response: |-
     7B81009614700FF7F7F
     7B821C1000000000000
-- expected_values:
-    CAMRYH_LAT_G: 0
-    CAMRYH_LNG_G: -0.02
-    CAMRYH_STEERING_ANGLE: -0.2
-    CAMRYH_YAW: 0
-  response: |-
-    7B81009614700FF807F
-    7B821FE00FF00000000
 - expected_values:
     CAMRYH_LAT_G: 0.02
     CAMRYH_LNG_G: 0
